@@ -21,9 +21,15 @@
     <ClCompile Include="BaiTap.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="SoNguyen.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="BaiTap.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SoNguyen.h">
       <Filter>Source Files</Filter>
     </ClInclude>
   </ItemGroup>

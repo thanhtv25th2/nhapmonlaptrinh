@@ -1,12 +1,4 @@
-#include <iostream>
-using namespace std;
-
-void nhap(int arr[], int& n) { 
-	cout << "Nhap so luong phan tu: ";
-	cin >> n;
-	for (int i = 0; i < 0; i++) {
-		cout << "Nhap phan tu thu " << i + 1 << ": ";
-		cin >> arr[i];
-	}
-
-}
+void nhap(int arr[], int& n);
+//void xuat(int arr[], int n);
+//void sochan(int arr[], int n);
+//void vitriam(int arr[], int n);
